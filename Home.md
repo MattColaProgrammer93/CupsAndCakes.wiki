@@ -4,7 +4,7 @@ Shopping website
 ## Requirements
 - Runs on ASP.NET Core MVC targeting .NET 6
 - Database will use SQL Server
-- Website will be published to Mircosoft Azure and run on Linux
+- Website will be published to Microsoft Azure and run on Linux
 
 ## Project Vision
 The website will hold the variety of orders and items. Customers will be able to make their own orders of their choosing.
