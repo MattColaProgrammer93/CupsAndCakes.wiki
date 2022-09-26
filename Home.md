@@ -14,4 +14,4 @@ As a {customer} I want to order {items} for a {event}
 
 
 - As a Customer I want to see the orders that I have created so that I can see how much cost will it be.
-- As a Customer I want to make changes or delete specific orders that  I don't want.
+- As a Customer I want to be able to (Add/Update/Delete) orders so that I can be able to adjust the orders at a quick pace
